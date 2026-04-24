@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Wi-Fi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="wifi-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+          <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+          <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+          <circle cx="12" cy="20" r="1" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <h1>Portal de Acesso Wi-Fi</h1>
+      <p class="subtitle">Informe seus dados para se conectar</p>
+
+      <form id="authForm" novalidate>
+        <div class="field-group">
+          <label for="cpf">CPF</label>
+          <input
+            type="text"
+            id="cpf"
+            name="cpf"
+            placeholder="000.000.000-00"
+            maxlength="14"
+            autocomplete="off"
+            required
+          />
+          <span class="field-error" id="cpfError"></span>
+        </div>
+
+        <div class="field-group">
+          <label for="conta">Conta Corrente</label>
+          <input
+            type="text"
+            id="conta"
+            name="conta"
+            placeholder="00000-0"
+            maxlength="10"
+            autocomplete="off"
+            required
+          />
+          <span class="field-error" id="contaError"></span>
+        </div>
+
+        <button type="submit" id="submitBtn">
+          <span id="btnText">Conectar</span>
+          <span id="btnSpinner" class="spinner hidden"></span>
+        </button>
+      </form>
+
+      <div id="feedbackMsg" class="feedback hidden"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
